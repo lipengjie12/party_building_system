@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.my.mapper.PartyMemberMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="BaseResultMap" type="com.my.model.PartyMemberDO">
+        <id column="id" property="id" />
+        <result column="name" property="name" />
+        <result column="gender" property="gender" />
+        <result column="ethnicity" property="ethnicity" />
+        <result column="birth_date" property="birthDate" />
+        <result column="phone" property="phone" />
+        <result column="id_card" property="idCard" />
+        <result column="join_date" property="joinDate" />
+        <result column="confirm_date" property="confirmDate" />
+        <result column="education" property="education" />
+        <result column="unit" property="unit" />
+        <result column="position" property="position" />
+        <result column="branch_id" property="branchId" />
+        <result column="photo" property="photo" />
+    </resultMap>
+
+    <!-- 通用查询结果列 -->
+    <sql id="Base_Column_List">
+        id, name, gender, ethnicity, birth_date, phone, id_card, join_date, confirm_date, education, unit, position, branch_id, photo
+    </sql>
+
+</mapper>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.my.mapper.EventParticipationMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="BaseResultMap" type="com.my.model.EventParticipationDO">
+        <id column="id" property="id" />
+        <result column="event_id" property="eventId" />
+        <result column="member_id" property="memberId" />
+        <result column="sign_up_time" property="signUpTime" />
+        <result column="status" property="status" />
+        <result column="check_in_time" property="checkInTime" />
+    </resultMap>
+
+    <!-- 通用查询结果列 -->
+    <sql id="Base_Column_List">
+        id, event_id, member_id, sign_up_time, status, check_in_time
+    </sql>
+
+</mapper>
